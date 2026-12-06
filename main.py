@@ -4,8 +4,8 @@
 from pathlib import Path
 
 LINE = (
-    "The world ends next Tuesday, when every group chat finally agrees "
-    "on a restaurant and the universe, stunned, quietly powers down."
+    "April 1, 2027: the world ends when every 'urgent' meeting could "
+    "have been an email, and the calendar finally takes revenge."
 )
 
 
